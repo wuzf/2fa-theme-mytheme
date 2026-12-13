@@ -145,6 +145,19 @@
       "source": "https://github.com/wuzf/2fa-theme-sketch"
     },
     {
+      "id": "swiss-for-2fa",
+      "kind": "app",
+      "name": "Swiss Grid（瑞士网格）",
+      "version": "1.0.0",
+      "description": "用编号和细线组织大号验证码。可一键切换智能聚合与全部平铺，按服务或顺序快速查找。",
+      "author": "2FA Theme Contributors",
+      "packageId": "dcedecd730b89855ddc25902ce5391b77db5923df8ffada3cb7cd9f4cd5802d6",
+      "path": "themes/swiss-for-2fa/2fa-theme.zip",
+      "sha256": "758b861b7a348c82c035141192bd6a1418961862bef5f29f5fc870b9ada4f9ba",
+      "size": 67331,
+      "source": "https://github.com/wuzf/2fa-theme-swiss"
+    },
+    {
       "id": "tactile-vault",
       "kind": "app",
       "name": "Tactile Vault（精密硬件）",
