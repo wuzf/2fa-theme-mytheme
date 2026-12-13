@@ -119,6 +119,19 @@
       "source": "https://github.com/wuzf/2fa-theme-linear"
     },
     {
+      "id": "material-for-2fa",
+      "kind": "app",
+      "name": "Material Tonal（莫兰迪色韵）",
+      "version": "1.0.0",
+      "description": "为触控设计的柔和色块、大号取码按钮和底部操作栏。支持四种配色，手机、平板和桌面分别使用一、二、三列。",
+      "author": "2FA Theme Contributors",
+      "packageId": "d40cb6636520841d9a6c43fd210d7150bcd207e27ee6d680acbccd2f3b4915d4",
+      "path": "themes/material-for-2fa/2fa-theme.zip",
+      "sha256": "f3927479c34accb94f6a3a9d63a2e3385da73d2e84ba529ae7ffa0538b7ae0f8",
+      "size": 70661,
+      "source": "https://github.com/wuzf/2fa-theme-material"
+    },
+    {
       "id": "neubrutalism-for-2fa",
       "kind": "app",
       "name": "Neubrutalism（新粗野主义）",
