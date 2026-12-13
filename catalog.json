@@ -132,6 +132,19 @@
       "source": "https://github.com/wuzf/2fa-theme-sketch"
     },
     {
+      "id": "tactile-vault",
+      "kind": "app",
+      "name": "Tactile Vault（精密硬件）",
+      "version": "1.0.0",
+      "description": "Braun / Teenage Engineering 精密硬件风双模主题（浅色 Tactile Vault + 深色 Obsidian Titanium）：桌面 220px 服务家族侧栏与快捷工具箱、平板横滑胶囊、手机底部 5 槽硬件 Dock，15 段 LED 倒计时与扫码主入口。",
+      "author": "2FA Theme Contributors",
+      "packageId": "812297a9a609d1397c2407a67a4443e518a02f99d94c63624529c413b22ddab1",
+      "path": "themes/tactile-vault/2fa-theme.zip",
+      "sha256": "01273ea658c3023ce82c92805619c07833bd02a43134602c2d2c8c6fae0f38f5",
+      "size": 53490,
+      "source": "https://github.com/wuzf/2fa-theme-tactile-vault"
+    },
+    {
       "id": "y2k-for-2fa",
       "kind": "app",
       "name": "Y2K Window · 千禧视窗",
