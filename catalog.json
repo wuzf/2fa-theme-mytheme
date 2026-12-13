@@ -145,6 +145,19 @@
       "source": "https://github.com/wuzf/2fa-theme-neubrutalism"
     },
     {
+      "id": "nordic-for-2fa",
+      "kind": "app",
+      "name": "Nordic Zen（北欧侘寂）",
+      "version": "1.0.0",
+      "description": "可折叠的单列清单，按服务整理账号。搜索时自动展开匹配组，下一码放在账号菜单中。",
+      "author": "2FA Theme Contributors",
+      "packageId": "93c144cfff2ce15fc45c206ceb48eab173f8240724576a4de455b681f4973328",
+      "path": "themes/nordic-for-2fa/2fa-theme.zip",
+      "sha256": "1211aae9315a74ec501e69729349576620e3dfc0a9f60b1d01f926400ea6c8a5",
+      "size": 57264,
+      "source": "https://github.com/wuzf/2fa-theme-nordic"
+    },
+    {
       "id": "pixel-for-2fa",
       "kind": "app",
       "name": "Pixel",
