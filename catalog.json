@@ -106,6 +106,19 @@
       "source": "https://github.com/wuzf/2fa-theme-journal"
     },
     {
+      "id": "linear-for-2fa",
+      "kind": "app",
+      "name": "Linear Slate（线性石板）",
+      "version": "1.0.0",
+      "description": "默认使用紧凑单行。按 / 搜索，方向键选择，回车复制，Esc 返回。可切换卡片视图。",
+      "author": "2FA Theme Contributors",
+      "packageId": "796a6741e306a9adb36b2413060b00898a8e95e5a06b3d136fdc5948c1a55040",
+      "path": "themes/linear-for-2fa/2fa-theme.zip",
+      "sha256": "cf1977205b5e775108ae128bb78a24cfa62e39f0a083c307862cc31c71207a14",
+      "size": 66332,
+      "source": "https://github.com/wuzf/2fa-theme-linear"
+    },
+    {
       "id": "neubrutalism-for-2fa",
       "kind": "app",
       "name": "Neubrutalism（新粗野主义）",
