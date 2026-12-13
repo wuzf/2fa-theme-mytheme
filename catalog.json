@@ -41,6 +41,19 @@
       "source": "https://github.com/wuzf/2fa-theme-codex"
     },
     {
+      "id": "cupertino-for-2fa",
+      "kind": "app",
+      "name": "Cupertino（果味原生）",
+      "version": "1.0.0",
+      "description": "侧栏按服务查找，分组列表突出当前码和圆环倒计时。手机用下拉选择服务，下一码放在账号菜单中。",
+      "author": "2FA Theme Contributors",
+      "packageId": "e355dcf4409790fdb88562597c2efc2964c294866dfa4e6873a44d231ad44c0e",
+      "path": "themes/cupertino-for-2fa/2fa-theme.zip",
+      "sha256": "38cfdaebe4185d77a8c4bc97261bc5a4a31fcc50bc3693d7cc13cb78b5a1c3ce",
+      "size": 60369,
+      "source": "https://github.com/wuzf/2fa-theme-cupertino"
+    },
+    {
       "id": "cyberpunk-for-2fa",
       "kind": "app",
       "name": "Neon Vault · 霓虹密库",
