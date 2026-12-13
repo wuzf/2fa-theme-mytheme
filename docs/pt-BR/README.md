@@ -1,5 +1,7 @@
 # Temas da comunidade do 2FA
 
+**[Testar temas online](https://2fa-themes.pages.dev/)**
+
 Este repositório público reúne os temas da comunidade do [2FA](https://github.com/wuzf/2fa). Os autores enviam pacotes completos por meio de pull requests (PRs). Depois que a equipe de manutenção analisa e integra o PR, o tema pode ser selecionado diretamente nas versões do 2FA compatíveis com o catálogo da comunidade.
 
 <!-- README_LANGUAGE_NAV_START -->
